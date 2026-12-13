@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import { NavLink, Link } from "react-router-dom";
 
@@ -11,6 +12,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="nav-container">
+
         {/* LOGO */}
         <Link to="/" className="brand" onClick={closeMenu}>
           <div className="jn-navbar-logo">
@@ -35,6 +37,7 @@ function Navbar() {
 
         {/* NAVIGATION */}
         <nav className={`nav-menu ${menuOpen ? "active" : ""}`}>
+
           <NavLink to="/" end onClick={closeMenu}>
             Home
           </NavLink>
@@ -54,17 +57,27 @@ function Navbar() {
           <NavLink to="/services" onClick={closeMenu}>
             Services
           </NavLink>
+
           <NavLink to="/why-choose" onClick={closeMenu}>
             Why Us
+          </NavLink>
+
+          <NavLink to="/photos" onClick={closeMenu}>
+            Photos
           </NavLink>
 
           <NavLink to="/contact" onClick={closeMenu}>
             Contact
           </NavLink>
 
-          <Link to="/apply" className="nav-button" onClick={closeMenu}>
+          <Link
+            to="/apply"
+            className="nav-button"
+            onClick={closeMenu}
+          >
             Apply Now
           </Link>
+
         </nav>
       </div>
     </header>
