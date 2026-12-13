@@ -9,6 +9,7 @@ import Vision from "./pages/Vision";
 import Products from "./pages/Products";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
+import Photos from "./pages/Photos";
 
 // Why Choose Page
 import WhyChoose from "./pages/WhyChoose";
@@ -35,6 +36,7 @@ function App() {
         {/* Apply Pages */}
         <Route path="/apply" element={<Apply />} />
         <Route path="/success" element={<ApplicationSuccess />} />
+        <Route path="/photos" element={<Photos />} />
 
         {/* 404 */}
         <Route
