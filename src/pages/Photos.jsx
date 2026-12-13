@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import Footer from "../components/Footer";
 import "./Photos.css";
 
 const companyPhotos = [
@@ -58,15 +58,19 @@ function Photos() {
   }, []);
 
   return (
-    <div className="jn-photos-page">
-
-      {/* GALLERY SECTION */}
+    <>
       <section className="jn-gallery">
 
+        {/* HEADING */}
         <div className="jn-gallery-heading">
           <span>JN FUEL PRIVATE LIMITED</span>
-          <h1>Our Photo <strong>Gallery</strong></h1>
+
+          <h1>
+            Our Photo <strong>Gallery</strong>
+          </h1>
+
           <div className="jn-heading-line"></div>
+
           <p>
             Explore our company, workplace and journey.
             A closer look at the people and vision behind JN Fuel.
@@ -85,13 +89,15 @@ function Photos() {
             <div className="jn-carousel-overlay">
               <div className="jn-slide-content">
                 <span>JN FUEL GALLERY</span>
+
                 <h2>{companyPhotos[currentSlide].title}</h2>
+
                 <p>{companyPhotos[currentSlide].description}</p>
               </div>
             </div>
           </div>
 
-          {/* PREVIOUS BUTTON */}
+          {/* PREVIOUS */}
           <button
             className="jn-slide-arrow jn-prev"
             onClick={prevSlide}
@@ -100,7 +106,7 @@ function Photos() {
             &#10094;
           </button>
 
-          {/* NEXT BUTTON */}
+          {/* NEXT */}
           <button
             className="jn-slide-arrow jn-next"
             onClick={nextSlide}
@@ -109,10 +115,11 @@ function Photos() {
             &#10095;
           </button>
 
-          {/* SLIDE COUNTER */}
+          {/* COUNTER */}
           <div className="jn-slide-counter">
             0{currentSlide + 1} / 0{companyPhotos.length}
           </div>
+
         </div>
 
         {/* DOTS */}
@@ -127,6 +134,7 @@ function Photos() {
           ))}
         </div>
 
+        {/* BOTTOM TEXT */}
         <div className="jn-gallery-bottom">
           <h2>Every Picture Tells Our Story</h2>
           <p>JN Fuel Private Limited</p>
@@ -134,62 +142,9 @@ function Photos() {
 
       </section>
 
-      {/* FOOTER */}
-      <footer className="jn-photos-footer">
-
-        <div className="jn-footer-container">
-
-          <div className="jn-footer-about">
-            <img
-              src="/jnfuellogo.png"
-              alt="JN Fuel Private Limited"
-            />
-
-            <h3>JN Fuel Private Limited</h3>
-
-            <p>
-              Committed to delivering reliable fuel solutions
-              and building a better tomorrow.
-            </p>
-          </div>
-
-          <div className="jn-footer-links">
-            <h3>Quick Links</h3>
-            <Link to="/">Home</Link>
-            <Link to="/about">About Us</Link>
-            <Link to="/vision">Our Vision</Link>
-            <Link to="/products">Products</Link>
-            <Link to="/services">Services</Link>
-            <Link to="/photos">Photo Gallery</Link>
-          </div>
-
-          <div className="jn-footer-links">
-            <h3>Explore More</h3>
-            <Link to="/why-choose">Why Choose Us</Link>
-            <Link to="/contact">Contact Us</Link>
-            <Link to="/apply">Apply Now</Link>
-          </div>
-
-          <div className="jn-footer-contact">
-            <h3>Get In Touch</h3>
-            <p>JN Fuel Private Limited</p>
-            <Link to="/contact" className="jn-footer-contact-btn">
-              Contact Us
-            </Link>
-          </div>
-
-        </div>
-
-        <div className="jn-footer-bottom">
-          <p>
-            © {new Date().getFullYear()} JN Fuel Private Limited.
-            All Rights Reserved.
-          </p>
-        </div>
-
-      </footer>
-
-    </div>
+      {/* EXISTING WEBSITE FOOTER */}
+      <Footer />
+    </>
   );
 }
 
