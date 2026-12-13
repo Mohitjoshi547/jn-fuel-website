@@ -1,0 +1,29 @@
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://jnfuelprivatelimited.co.in/photos</loc>
+    <image:image>
+      <image:loc>https://jnfuelprivatelimited.co.in/Company1.jpeg</image:loc>
+      <image:title>JN Fuel Private Limited Company Photo 1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jnfuelprivatelimited.co.in/Company2.jpeg</image:loc>
+      <image:title>JN Fuel Private Limited Infrastructure</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jnfuelprivatelimited.co.in/Company3.jpeg</image:loc>
+      <image:title>JN Fuel Private Limited Workplace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jnfuelprivatelimited.co.in/Company4.jpeg</image:loc>
+      <image:title>JN Fuel Private Limited Company</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jnfuelprivatelimited.co.in/Company5.jpeg</image:loc>
+      <image:title>JN Fuel Private Limited Company Journey</image:title>
+    </image:image>
+  </url>
+
+</urlset>
