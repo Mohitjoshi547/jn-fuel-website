@@ -9,30 +9,35 @@ const companyPhotos = [
     title: "Welcome to JN Fuel",
     description: "Our vision, our workplace and our journey.",
     image: "/Company1.jpeg",
+    alt: "JN Fuel Private Limited company photograph",
   },
   {
     id: 2,
     title: "Our Infrastructure",
     description: "Building a strong foundation for excellence.",
     image: "/Company2.jpeg",
+    alt: "JN Fuel Private Limited infrastructure and facilities",
   },
   {
     id: 3,
     title: "Our Workplace",
     description: "A professional environment built for growth.",
     image: "/Company3.jpeg",
+    alt: "JN Fuel Private Limited workplace",
   },
   {
     id: 4,
     title: "Our Company",
     description: "Together, we move towards a better future.",
     image: "/Company4.jpeg",
+    alt: "JN Fuel Private Limited company and team",
   },
   {
     id: 5,
     title: "Our Journey",
     description: "Growing stronger with every step.",
     image: "/Company5.jpeg",
+    alt: "JN Fuel Private Limited company journey",
   },
 ];
 
@@ -60,30 +65,30 @@ function Photos() {
   return (
     <>
       <section className="jn-gallery">
-
-        {/* HEADING */}
         <div className="jn-gallery-heading">
           <span>JN FUEL PRIVATE LIMITED</span>
 
           <h1>
-            Our Photo <strong>Gallery</strong>
+            JN Fuel Company Photo <strong>Gallery</strong>
           </h1>
 
           <div className="jn-heading-line"></div>
 
           <p>
-            Explore our company, workplace and journey.
-            A closer look at the people and vision behind JN Fuel.
+            Explore JN Fuel Private Limited company photos, infrastructure,
+            workplace and journey. Discover more about our company and vision.
           </p>
         </div>
 
-        {/* CAROUSEL */}
         <div className="jn-carousel">
-
           <div className="jn-carousel-image" key={currentSlide}>
             <img
               src={companyPhotos[currentSlide].image}
-              alt={companyPhotos[currentSlide].title}
+              alt={companyPhotos[currentSlide].alt}
+              title={companyPhotos[currentSlide].title}
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
             />
 
             <div className="jn-carousel-overlay">
@@ -97,7 +102,6 @@ function Photos() {
             </div>
           </div>
 
-          {/* PREVIOUS */}
           <button
             className="jn-slide-arrow jn-prev"
             onClick={prevSlide}
@@ -106,7 +110,6 @@ function Photos() {
             &#10094;
           </button>
 
-          {/* NEXT */}
           <button
             className="jn-slide-arrow jn-next"
             onClick={nextSlide}
@@ -115,14 +118,11 @@ function Photos() {
             &#10095;
           </button>
 
-          {/* COUNTER */}
           <div className="jn-slide-counter">
             0{currentSlide + 1} / 0{companyPhotos.length}
           </div>
-
         </div>
 
-        {/* DOTS */}
         <div className="jn-carousel-dots">
           {companyPhotos.map((photo, index) => (
             <button
@@ -134,15 +134,31 @@ function Photos() {
           ))}
         </div>
 
-        {/* BOTTOM TEXT */}
+        {/* All photos are included in the page HTML for search engines */}
         <div className="jn-gallery-bottom">
           <h2>Every Picture Tells Our Story</h2>
           <p>JN Fuel Private Limited</p>
         </div>
 
+        <div className="jn-gallery-seo-images">
+          {companyPhotos.map((photo) => (
+            <figure key={photo.id}>
+              <img
+                src={photo.image}
+                alt={photo.alt}
+                title={photo.title}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <h3>{photo.title}</h3>
+                <p>{photo.description}</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </section>
 
-      {/* EXISTING WEBSITE FOOTER */}
       <Footer />
     </>
   );

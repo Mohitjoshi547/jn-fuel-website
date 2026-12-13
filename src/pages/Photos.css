@@ -384,3 +384,31 @@
     width: 125px;
   }
 }
+
+.jn-gallery-seo-images {
+  width: min(1100px, 92%);
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.jn-gallery-seo-images figure {
+  margin: 0;
+}
+
+.jn-gallery-seo-images img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.jn-gallery-seo-images figcaption h3 {
+  margin: 12px 0 6px;
+}
+
+.jn-gallery-seo-images figcaption p {
+  margin: 0;
+}
