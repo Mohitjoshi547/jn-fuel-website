@@ -6,27 +6,27 @@ const companyPhotos = [
   {
     id: 1,
     title: "Company Infrastructure",
-    image: "/company1.jpg",
+    image: "/Company1.jpeg",
   },
   {
     id: 2,
     title: "Our Operations",
-    image: "/company2.jpg",
+    image: "/Company2.jpeg",
   },
   {
     id: 3,
     title: "Our Team",
-    image: "/company3.jpg",
+    image: "/Company3.jpeg",
   },
   {
     id: 4,
     title: "Company Activities",
-    image: "/company4.jpg",
+    image: "/Company4.jpeg",
   },
   {
     id: 5,
     title: "Our Journey",
-    image: "/company5.jpg",
+    image: "/Company5.jpeg",
   },
 ];
 
